@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../DataAccessLayer/DataAccessLayer.csproj" Id="d663d660-02ac-41f1-bfe4-1430226bbe31" />
+  <Project Path="../EntityLayer/EntityLayer.csproj" Id="c3777903-1605-47cf-ab4c-dc3a08b190b5" />
+  <Project Path="../LogicLayer/LogicLayer.csproj" Id="b6da16a5-5396-426e-a817-1586da5421f9" />
+  <Project Path="NKatmanliMimari.csproj" Id="274e7ffb-0dad-446b-9b31-790aa4548610" />
+</Solution>
